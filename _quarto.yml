@@ -7,12 +7,12 @@ project:
     - news/**/*.qmd
 
 website:
-  title: "Complementarity"
+  title: "Complementarism"
   search: true
   navbar:
     left:
       - href: index.qmd
-        text: what is complementarity?
+        text: what is complementarism?
       - href: essays/index.qmd
         text: essays
       - href: news/index.qmd

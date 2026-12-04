@@ -3,4 +3,4 @@ title: Test essay
 description: A sample entry for the essays section.
 ---
 
-This is a placeholder for a longer piece on complementarity.
+This is a placeholder for a longer piece on complementarism.
