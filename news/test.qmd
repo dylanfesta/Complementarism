@@ -1,0 +1,7 @@
+---
+title: Test news item
+description: A sample update for the news section.
+date: 2026-12-04
+---
+
+The wiki now has a landing page and sections for essays and news.

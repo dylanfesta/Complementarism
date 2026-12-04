@@ -1,0 +1,8 @@
+---
+title: news
+listing:
+  contents: "*.qmd"
+  type: default
+  fields: [date, title, description]
+  sort: "date desc"
+---

@@ -1,0 +1,8 @@
+---
+title: "what is complementarism?"
+---
+
+Complementarism is a new ideological movement that strongly advocates for the role of human intelligence, skill, taste as complementary to artificial intelligence.
+
+
+This wiki collects [essays](essays/index.qmd) exploring the idea and [news](news/index.qmd) about the project.

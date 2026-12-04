@@ -1,0 +1,8 @@
+---
+title: essays
+listing:
+  contents: "*.qmd"
+  type: default
+  fields: [title, description]
+  sort: "title"
+---

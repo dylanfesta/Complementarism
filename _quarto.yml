@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - essays/**/*.qmd
+    - news/**/*.qmd
+
+website:
+  title: "Complementarity"
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: what is complementarity?
+      - href: essays/index.qmd
+        text: essays
+      - href: news/index.qmd
+        text: news
+
+format:
+  html:
+    theme: darkly
+    css: styles.css
+    toc: true
+    toc-depth: 5
+    toc-title: Contents
+    code-fold: true
+
+lang: en
